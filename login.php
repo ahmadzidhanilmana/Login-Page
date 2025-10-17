@@ -21,7 +21,7 @@ if ($username === $username_valid && $password === $password_valid) {
     ];
 
     $jumlah_login = count($_SESSION['login']);
-    echo "Selamat Datang, $username, anda telah login sebanyak $jumlah_login kali";
+    echo "Welcome, $username, anda telah login sebanyak $jumlah_login kali";
     echo '<br>';
     echo '<a href="logout.php">Logout</a>';
     echo '<pre>';
